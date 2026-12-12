@@ -27,6 +27,7 @@ import { Proposition26 } from './proposition26';
 import { Proposition27 } from './proposition27';
 import { Proposition28 } from './proposition28';
 import { Proposition29 } from './proposition29';
+import { Proposition30 } from './proposition30';
 import { Proposition31 } from './proposition31';
 import { Proposition32 } from './proposition32';
 import { Proposition33 } from './proposition33';
@@ -90,6 +91,7 @@ export const models = {
   'Proposition 27': Proposition27,
   'Proposition 28': Proposition28,
   'Proposition 29': Proposition29,
+  'Proposition 30': Proposition30,
   'Proposition 31': Proposition31,
   'Proposition 32': Proposition32,
   'Proposition 33': Proposition33,
