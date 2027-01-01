@@ -101,8 +101,8 @@
 
     background-color: var(--theme-slider-text);
 
-    mask: url("/sliders.svg") center / contain no-repeat;
-    -webkit-mask: url("/sliders.svg") center / contain no-repeat;
+    mask: url("./assets/sliders.svg") center / contain no-repeat;
+    -webkit-mask: url("./assets/sliders.svg") center / contain no-repeat;
 }
 
 .page-controls {
