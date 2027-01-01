@@ -1,4 +1,5 @@
 import 'katex/dist/katex.min.css';
+import './style.css';
 import { models } from './models/models';
 import { ModelRenderer } from './core/model-renderer';
 
